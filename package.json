@@ -13,6 +13,15 @@
   "dependencies": {
     "ejs": "^6.0.1",
     "express": "^5.2.1",
+    "multer": "^2.2.0",
     "mysql2": "^3.22.5"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/25044598ShawnTayYaoTiing/Supermarketapp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/25044598ShawnTayYaoTiing/Supermarketapp/issues"
+  },
+  "homepage": "https://github.com/25044598ShawnTayYaoTiing/Supermarketapp#readme"
 }
